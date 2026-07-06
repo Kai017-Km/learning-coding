@@ -1,46 +1,52 @@
-body{
-    width: 90%;
-    max-width: 1200px;
-    background-image: linear-gradient(rgba(2, 13, 0, 0.75),rgba(166,99,204, 0.75)), url(https://images.pexels.com/photos/27114129/pexels-photo-27114129.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load);
-    background-size: cover;
-    background-repeat: no-repeat;
-    color:white;
-    font-family: 'Poppins', sans-serif;
-    margin: 0 auto;
-    padding: 8px 15px;
-  }
-  p{
-    font-style: italic;
-  }
-  h1,p{
-    text-align: center;
-  }
-  input,select,textarea{
-    width:100%;
-  }
-  .container{
-    width: 73%;
-    max-width: 600px;
-    background-color: #414066;
-    margin: 1em auto;
-    padding: 40px;
-    font-family: 'Poppins', sans-serif;
-  }
-  .button{
-    text-align: center;
-    margin: 20px;
-  }
-  .submit{
-    height: 5vh;
-    background-color: rgb(57, 231, 57); 
-    padding: 4px 250px;
-  }
-  .namer{
-    height: 4vh;
-    margin: 0px 0px 20px;
-    padding: 5px;
-    font-family: 'Poppins', sans-serif;
-  }
-  .idea{
-    margin-top: 30px;
-  }
+body {
+  width: 90%;
+  max-width: 1200px;
+  background-image:
+    linear-gradient(rgba(2, 13, 0, 0.75), rgba(166, 99, 204, 0.75)),
+    url(https://images.pexels.com/photos/27114129/pexels-photo-27114129.jpeg?auto=compress&cs=tinysrgb&w=600&lazy=load);
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  margin: 0 auto;
+  padding: 8px 15px;
+}
+p {
+  font-style: italic;
+}
+h1,
+p {
+  text-align: center;
+}
+input,
+select,
+textarea {
+  width: 100%;
+}
+.container {
+  width: 73%;
+  max-width: 600px;
+  background-color: #414066;
+  margin: 1em auto;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  border-radius: 16px;
+}
+.button {
+  text-align: center;
+  margin: 20px;
+}
+.submit {
+  height: 5vh;
+  background-color: rgb(57, 231, 57);
+  padding: 4px 250px;
+}
+.namer {
+  height: 4vh;
+  margin: 0px 0px 20px;
+  padding: 5px;
+  font-family: "Poppins", sans-serif;
+}
+.idea {
+  margin-top: 30px;
+}
