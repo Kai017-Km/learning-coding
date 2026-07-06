@@ -1,0 +1,7 @@
+a = input("Введите ваши слова: ")
+b = a.split()
+c = a.replace("?!.,:", "")
+allsimvol = a.replace(" ", "")
+mid_len = len(c) // len(b)
+print("Средняя длина слова равно: ", mid_len)
+print("Общее количество  букв без пробела:", len(allsimvol))

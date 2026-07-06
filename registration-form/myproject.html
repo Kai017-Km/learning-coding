@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"/>
+    <title>My HTML Project</title>
+</head>
+<body>
+  <h1 id="title">My Project</h1>
+  <p id="description">Thanks for rating this project</p>
+  <div class="container">
+    <form id="survey-form">
+      <div class="name-user">
+        <label id="name-label">Name<input class="namer" id="name" type="text" placeholder="Enter your name" required></label>
+      </div>
+      <div class="name-email">
+        <label id="email-label">Email<input class="namer" id="email" type="email" placeholder="Enter your email" required></label>
+      <div class="name-age">
+        <label id="number-label">Age<input class="namer" id="number" type="number" placeholder="Enter your age" min="9" max="100" required></label>
+      </div>
+      <div class="history">
+        <label>Who is the smartest person in history
+          <select class="namer" id="dropdown">
+            <option disabled selected value="">Select an option</option>
+            <option>Albert Einstein</option>
+            <option>Me</option>
+            <option>Nikola Tesla</option>
+            <option>Izaac Newton</option>
+          </select>
+        </label>
+      </div>
+      <div class="relationship">
+        <label>Would you hate me if I will hate you?</label>
+        <label><input name="user-hate" class="inline" value="absolutely-yes" type="radio" checked>Absolutely yes</label>
+        <label><input class="inline" name="user-hate" value="I-dont-know" type="radio">I dont know</label>
+        <label><input class="inline" name="user-hate" value="Maybe" type="radio">Maybe</label>
+      </div>
+      <div class="hobby">
+        </p>What's your favorite hobby</p>
+        <label><input class="inline" name="hobby" value="sport" type="checkbox" checked>Sport</label>
+        <label><input class="inline" name="hobby" value="video-games" type="checkbox">Video games</label>
+        <label><input class="inline" name="hobby" value="reading" type="checkbox">Reading</label>
+      </div>
+      <div class="idea">
+        <label>Ideas to help us<textarea id="ideas" name="idea" rows="4" cols="30" placeholder="Enter your ideas here"></textarea></label>
+      </div>
+      <div class="button">
+        <button id="submit" class="submit" type="submit">Submit</button>
+      </div>
+    </form>
+  </div> 
+</body>
+</html>
